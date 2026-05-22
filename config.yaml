@@ -1,0 +1,22 @@
+# Ticker desktop strip — copy to config.yaml and adjust intervals (seconds).
+
+refresh:
+  quotes: 60          # commodities (WTI, etc.)
+  quotes_daily: 86400 # USD/INR, gold, silver — once per 24h (calendar day also triggers)
+  sensors: 10         # CPU/GPU temperature
+
+api:
+  host: 127.0.0.1
+  port: 18765
+
+window:
+  # 8 cards @ CARD_MIN_WIDTH + gaps + controls — see README window.width formula
+  width: 1411
+  # height: default from default_ticker_window_height() (~36: ~26px card row + margins + 2px scrollbar)
+  height: 36
+  # Keep ticker above other windows (GTK set_keep_above; works on X11 and Wayland)
+  on_top: true
+  # Optional initial position (monitor-relative px). Omit both for top-center (work area + 8px).
+  # y: 0 or negative may tuck under the top panel on X11; GNOME Wayland often clamps drag/place.
+  # x: 120
+  # y: 0

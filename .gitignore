@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
+dist/
+*.egg-info/
+.env
+resources/logs/*.log
+resources/quote_daily_baseline.json
